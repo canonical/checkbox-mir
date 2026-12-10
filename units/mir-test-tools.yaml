@@ -67,7 +67,7 @@ imports:
 - from com.canonical.certification import snap
 - from com.canonical.certification import kernel_package
 requires:
-- (executable.name == mir_context.host_executable and "{skip}" == "false")
+- (executable.name == mir_context.host_executable and "{skip}" == "False")
 - '[manifest.run_wayland_tests, "{wayland}"] == ["True", "True"] or [manifest.run_xwayland_tests, "{xwayland}"] == ["True", "True"] or [manifest.run_hosted_tests, "{hosted}"] == ["True", "True"]'
 - normal_user.uid == logind_sessions.user and logind_sessions.active == "yes" and logind_sessions.remote == "no"
 - connections.plug == mir_context.host_logind_plug
