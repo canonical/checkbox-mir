@@ -161,7 +161,7 @@ parts:
     plugin: python
     source: https://github.com/canonical/mir-ci.git
     source-subdir: mir-ci
-    source-commit: e05b7b2ce2f48b31b1e766fcb67e3b1ecb23e85b
+    source-commit: 2f1a1031598e84f9932d2f15a52ac064b10c247a
     build-packages:
     - git-lfs
     - libssl-dev
